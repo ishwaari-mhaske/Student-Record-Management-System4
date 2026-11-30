@@ -4,7 +4,7 @@
 
 The procedural Student Management System is redesigned with **classes and objects** — encapsulation, inheritance, polymorphism and abstraction — so the code is reusable, maintainable and scalable. Data is stored in JSON and exported to CSV.
 
-- **Author:** Khushi Pansare (Roll No. 48)
+- **Author:** Ishwari Mhaske (Roll No. 18)
 - **Language:** Python 3.8+ (standard library only)
 
 ## Class overview
@@ -48,9 +48,4 @@ Sample data is in `data/academic.json`; `data/marks_export.csv` is the CSV expor
 └── screenshots/
 ```
 
-## Screenshots
-![Add students](screenshots/01_add_students_marks_attendance.png)
-![Reports](screenshots/02_reports_polymorphism.png)
-![Update, search, delete](screenshots/03_update_search_delete.png)
-![Exceptions](screenshots/04_exception_handling.png)
-![Corrupt file](screenshots/05_corrupt_file.png)
+
